@@ -1,0 +1,14 @@
+div{
+    margin: 10px;
+    margin: 12px;
+    padding: 10px;
+    margin-left: 35px;
+    padding-right: 19px;
+    width: 100px;
+    height: 200px;
+    display: none;
+    display: flex;
+    position: relative;
+    position: absolute;
+    text-align: center;
+}
